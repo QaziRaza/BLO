@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BLO Services | Premium Security Solutions in Belgium</title>
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            500: '#ff6b35',
+                            600: '#e85d04',
+                        },
+                        dark: {
+                            900: '#0f172a',
+                            800: '#1e293b',
+                            700: '#334155',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Smooth scrolling and transitions */
+        html { scroll-behavior: smooth; }
+        body { transition: background-color 0.3s ease, color 0.3s ease; }
+        
+        /* Glassmorphism utilities */
+        .glass {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        /* Subtle hover lift for service cards */
+        .service-card {
+            transition: transform 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275), box-shadow 0.4s ease;
+        }
+        .service-card:hover {
+            transform: translateY(-10px);
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-900 dark:bg-dark-900 dark:text-white antialiased selection:bg-brand-500 selection:text-white">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 transition-all duration-300" id="navbar">
+        <div class="glass border-b border-gray-200/20 dark:border-white/10">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="flex items-center justify-between h-20">
+                    <!-- Logo Section -->
+                    <div class="flex-shrink-0 flex items-center gap-3">
+                        <img src="BLO.jpeg" alt="BLO Services Logo" class="h-10 w-auto rounded shadow-sm">
+                        <span class="font-bold text-xl tracking-wider uppercase text-gray-900 dark:text-white">BLO Services</span>
+                    </div>
+                    
+                    <!-- Desktop Menu -->
+                    <div class="hidden md:block">
+                        <div class="ml-10 flex items-baseline space-x-8">
+                            <a href="#home" class="hover:text-brand-500 transition-colors px-3 py-2 rounded-md text-sm font-semibold">Home</a>
+                            <a href="#services" class="hover:text-brand-500 transition-colors px-3 py-2 rounded-md text-sm font-semibold">Services</a>
+                            <a href="#about" class="hover:text-brand-500 transition-colors px-3 py-2 rounded-md text-sm font-semibold">About Us</a>
+                            <a href="#contact" class="hover:text-brand-500 transition-colors px-3 py-2 rounded-md text-sm font-semibold">Contact</a>
+                            
+                            <!-- Theme Toggle Button -->
+                            <button id="theme-toggle" class="p-2 rounded-lg bg-gray-200 dark:bg-dark-700 hover:bg-gray-300 dark:hover:bg-dark-800 transition-colors focus:outline-none focus:ring-2 focus:ring-brand-500 flex items-center justify-center">
+                                <i class="fas fa-sun hidden dark:block text-yellow-400"></i>
+                                <i class="fas fa-moon block dark:hidden text-gray-700"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="home" class="relative h-screen flex items-center justify-center overflow-hidden">
+        <!-- Replace 'your-video-file.mp4' with the actual filename of the provided video -->
+        <video class="absolute z-0 w-auto min-w-full min-h-full max-w-none object-cover" autoplay loop muted playsinline>
+            <source src="BLO_video.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+        
+        <!-- Gradient Overlay -->
+        <div class="absolute z-10 inset-0 bg-gradient-to-b from-dark-900/80 via-dark-900/60 to-dark-900/90"></div>
+        
+        <!-- Hero Content -->
+        <div class="relative z-20 text-center px-4 max-w-4xl mx-auto mt-16">
+            <h1 class="text-5xl md:text-7xl font-extrabold text-white tracking-tight mb-6 drop-shadow-lg">
+                Absolute <span class="text-brand-500">Security.</span><br>Zero Compromise.
+            </h1>
+            <p class="mt-4 text-xl md:text-2xl text-gray-200 font-light mb-10 drop-shadow-md">
+                State-of-the-art surveillance, fire protection, and access control for domestic, commercial, and industrial clients across Belgium.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
+                <a href="#services" class="px-8 py-4 bg-brand-600 hover:bg-brand-500 text-white rounded-md font-semibold transition-all duration-300 shadow-[0_0_20px_rgba(232,93,4,0.4)] hover:shadow-[0_0_30px_rgba(232,93,4,0.6)]">
+                    Explore Services
+                </a>
+                <a href="#contact" class="px-8 py-4 bg-transparent border-2 border-white hover:bg-white hover:text-dark-900 text-white rounded-md font-semibold transition-all duration-300">
+                    Get a Quote
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Stats / Experience Banner -->
+    <section class="bg-brand-600 py-8 relative z-30">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-center text-white">
+                <div>
+                    <h3 class="text-4xl font-bold mb-2">12 years</h3>
+                    <p class="text-brand-100 font-medium uppercase tracking-wide">Industry Experience</p>
+                </div>
+                <div>
+                    <h3 class="text-4xl font-bold mb-2">24/7</h3>
+                    <p class="text-brand-100 font-medium uppercase tracking-wide">Active Monitoring</p>
+                </div>
+                <div>
+                    <h3 class="text-4xl font-bold mb-2">100%</h3>
+                    <p class="text-brand-100 font-medium uppercase tracking-wide">Compliance Standards</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-24 bg-gray-50 dark:bg-dark-900 transition-colors">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-5xl font-bold mb-4">Comprehensive <span class="text-brand-500">Protection</span></h2>
+                <p class="text-gray-600 dark:text-gray-400 max-w-2xl mx-auto text-lg">We design, install, maintain, and monitor advanced security networks tailored to your exact environment.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Service 1 -->
+                <div class="service-card bg-white dark:bg-dark-800 rounded-xl p-8 shadow-lg border border-gray-100 dark:border-dark-700">
+                    <div class="w-14 h-14 bg-brand-500/10 rounded-lg flex items-center justify-center mb-6">
+                        <i class="fas fa-video text-2xl text-brand-500"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Security Cameras</h3>
+                    <p class="text-gray-600 dark:text-gray-400 leading-relaxed">High-definition CCTV and IP camera networks with night vision and remote mobile access for total visibility.</p>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="service-card bg-white dark:bg-dark-800 rounded-xl p-8 shadow-lg border border-gray-100 dark:border-dark-700">
+                    <div class="w-14 h-14 bg-brand-500/10 rounded-lg flex items-center justify-center mb-6">
+                        <i class="fas fa-fire-extinguisher text-2xl text-brand-500"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Fire Alarms</h3>
+                    <p class="text-gray-600 dark:text-gray-400 leading-relaxed">Early-detection smoke and heat sensor systems designed for rapid emergency response and compliance.</p>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="service-card bg-white dark:bg-dark-800 rounded-xl p-8 shadow-lg border border-gray-100 dark:border-dark-700">
+                    <div class="w-14 h-14 bg-brand-500/10 rounded-lg flex items-center justify-center mb-6">
+                        <i class="fas fa-id-card text-2xl text-brand-500"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Access Control</h3>
+                    <p class="text-gray-600 dark:text-gray-400 leading-relaxed">Biometric, keycard, and fob entry systems to securely manage internal and external building traffic.</p>
+                </div>
+
+                <!-- Service 4 -->
+                <div class="service-card bg-white dark:bg-dark-800 rounded-xl p-8 shadow-lg border border-gray-100 dark:border-dark-700">
+                    <div class="w-14 h-14 bg-brand-500/10 rounded-lg flex items-center justify-center mb-6">
+                        <i class="fas fa-bell text-2xl text-brand-500"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Security Alarms</h3>
+                    <p class="text-gray-600 dark:text-gray-400 leading-relaxed">Robust intrusion detection utilizing motion sensors and window/door contacts to deter unauthorized entry.</p>
+                </div>
+
+                <!-- Service 5 -->
+                <div class="service-card bg-white dark:bg-dark-800 rounded-xl p-8 shadow-lg border border-gray-100 dark:border-dark-700">
+                    <div class="w-14 h-14 bg-brand-500/10 rounded-lg flex items-center justify-center mb-6">
+                        <i class="fas fa-headset text-2xl text-brand-500"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">24/7 Monitoring</h3>
+                    <p class="text-gray-600 dark:text-gray-400 leading-relaxed">Around-the-clock surveillance from our dedicated operations center, ensuring immediate threat verification.</p>
+                </div>
+
+                <!-- Service 6 -->
+                <div class="service-card bg-white dark:bg-dark-800 rounded-xl p-8 shadow-lg border border-gray-100 dark:border-dark-700">
+                    <div class="w-14 h-14 bg-brand-500/10 rounded-lg flex items-center justify-center mb-6">
+                        <i class="fas fa-tools text-2xl text-brand-500"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Installation & Maintenance</h3>
+                    <p class="text-gray-600 dark:text-gray-400 leading-relaxed">Expert deployment and routine system health checks to guarantee your hardware never fails when needed most.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-24 bg-white dark:bg-dark-800 transition-colors border-t border-gray-100 dark:border-dark-700">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-5xl font-bold mb-4">Secure Your <span class="text-brand-500">Premises</span></h2>
+                <p class="text-gray-600 dark:text-gray-400">Reach out today for a custom consultation or support request.</p>
+            </div>
+
+            <div class="bg-gray-50 dark:bg-dark-900 rounded-2xl p-8 md:p-12 shadow-inner border border-gray-200 dark:border-dark-700">
+                <form action="#" method="POST" class="space-y-6">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div>
+                            <label for="name" class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-2">Full Name</label>
+                            <input type="text" id="name" class="w-full px-4 py-3 rounded-lg bg-white dark:bg-dark-800 border border-gray-300 dark:border-dark-700 focus:ring-2 focus:ring-brand-500 focus:border-transparent outline-none transition-all dark:text-white" placeholder="John Doe" required>
+                        </div>
+                        <div>
+                            <label for="email" class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-2">Email Address</label>
+                            <input type="email" id="email" class="w-full px-4 py-3 rounded-lg bg-white dark:bg-dark-800 border border-gray-300 dark:border-dark-700 focus:ring-2 focus:ring-brand-500 focus:border-transparent outline-none transition-all dark:text-white" placeholder="john@example.com" required>
+                        </div>
+                    </div>
+                    
+                    <div>
+                        <label for="client_type" class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-2">Client Type</label>
+                        <select id="client_type" class="w-full px-4 py-3 rounded-lg bg-white dark:bg-dark-800 border border-gray-300 dark:border-dark-700 focus:ring-2 focus:ring-brand-500 focus:border-transparent outline-none transition-all dark:text-white">
+                            <option>Domestic / Residential</option>
+                            <option>Business / Commercial</option>
+                            <option>Industrial</option>
+                        </select>
+                    </div>
+
+                    <div>
+                        <label for="message" class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-2">Message</label>
+                        <textarea id="message" rows="4" class="w-full px-4 py-3 rounded-lg bg-white dark:bg-dark-800 border border-gray-300 dark:border-dark-700 focus:ring-2 focus:ring-brand-500 focus:border-transparent outline-none transition-all dark:text-white resize-none" placeholder="How can we help secure your property?" required></textarea>
+                    </div>
+                    
+                    <!-- Button wrapper to ensure perfect alignment -->
+                    <div class="flex justify-end pt-2">
+                        <button type="submit" class="px-8 py-4 bg-brand-600 hover:bg-brand-500 text-white rounded-lg font-bold transition-colors w-full md:w-auto shadow-md">
+                            Send Message <i class="fas fa-paper-plane ml-2"></i>
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark-900 text-gray-400 py-12 border-t border-white/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div>
+                <div class="flex items-center gap-3 mb-4">
+                    <img src="BLO.jpeg" alt="BLO Services Logo" class="h-8 w-auto rounded opacity-80 grayscale hover:grayscale-0 transition-all">
+                    <span class="font-bold text-lg text-white">BLO Services</span>
+                </div>
+                <p class="text-sm">Providing top-tier security systems, fire prevention, and 24/7 monitoring across Belgium.</p>
+            </div>
+            <div>
+                <h4 class="text-white font-semibold mb-4">Contact Info</h4>
+                <ul class="space-y-2 text-sm">
+                    <li><i class="fas fa-map-marker-alt w-5 text-brand-500"></i> Brussels, Belgium</li>
+                    <li><i class="fas fa-envelope w-5 text-brand-500"></i> support@bloservices.de</li>
+                    <li><i class="fas fa-phone w-5 text-brand-500"></i> +49 800 123 4567</li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="text-white font-semibold mb-4">Quick Links</h4>
+                <ul class="space-y-2 text-sm">
+                    <li><a href="#services" class="hover:text-brand-500 transition-colors">Our Services</a></li>
+                    <li><a href="#contact" class="hover:text-brand-500 transition-colors">Request Quote</a></li>
+                    <li><a href="#" class="hover:text-brand-500 transition-colors">Privacy Policy</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-12 pt-8 border-t border-white/10 flex flex-col md:flex-row justify-between items-center">
+            <p class="text-sm">&copy; 2026 BLO Services. All rights reserved.</p>
+            <p class="text-sm mt-2 md:mt-0 opacity-50">Developed by Raza Qazi</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script>
+        // Dark/Light Mode Toggle Logic updating the entire page perfectly
+        const themeToggleBtn = document.getElementById('theme-toggle');
+        const htmlElement = document.documentElement;
+        const iconSun = themeToggleBtn.querySelector('.fa-sun');
+        const iconMoon = themeToggleBtn.querySelector('.fa-moon');
+
+        themeToggleBtn.addEventListener('click', () => {
+            htmlElement.classList.toggle('dark');
+        });
+
+        // Navbar blur effect on scroll
+        const navbar = document.getElementById('navbar');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) {
+                navbar.classList.add('shadow-md');
+            } else {
+                navbar.classList.remove('shadow-md');
+            }
+        });
+    </script>
+</body>
+</html>
